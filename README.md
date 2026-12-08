@@ -4,12 +4,6 @@
 
 📍 **Dublin**
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=redhat" />
-  </a>
-</p>
-
 Software Engineer with 1 year of professional experience in building open source enterprise AI infrastructure in collaboration with NVIDIA, Meta and IBM Research during 2 internships at Red Hat AI and contributions to the Rust compiler.
 
 Projects I worked on:<br>
